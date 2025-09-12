@@ -75,21 +75,37 @@ export KEYTIMEOUT=30
 bindkey "kj" vi-cmd-mode
 
 # change cursor shape for different vi modes
-# https://unix.stackexchange.com/questions/433273/changing-cursor-style-based-on-mode-in-both-zsh-and-vim
-function zle-keymap-select {
-  if [[ ${KEYMAP} == vicmd ]] ||
-     [[ $1 = 'block' ]]; then
-    echo -ne '\e[2 q'
-  elif [[ ${KEYMAP} == main ]] ||
-       [[ ${KEYMAP} == viins ]] ||
-       [[ ${KEYMAP} = '' ]] ||
-       [[ $1 = 'beam' ]]; then
+function __set_beam_cursor {
+    echo -ne '\e\e]12;black\a'
     echo -ne '\e[6 q'
-  fi
+}
+
+function __set_block_cursor {
+  echo -ne '\e]12;#d8d5c7\a'
+    echo -ne '\e[2 q'
+}
+
+function zle-keymap-select {
+  case $KEYMAP in
+    vicmd) __set_block_cursor;;
+    viins|main) __set_beam_cursor;;
+  esac
 }
 zle -N zle-keymap-select
-zle-line-init() {
-  echo -ne '\e[6 q'
+
+precmd_functions+=(__set_beam_cursor)
+
+function nvim {
+  # 1. Set the cursor to the desired block style for the nvim session
+  __set_block_cursor
+
+  # 2. Run the actual neovim command, passing all arguments
+  command nvim "$@"
+
+  # 3. After nvim exits, restore the zsh cursor based on the current keymap
+  #    This intelligently switches back to a beam or block depending on
+  #    whether you're in insert or normal mode in the shell.
+  zle-keymap-select
 }
 
 # Fix weird directory colors from ls
@@ -109,3 +125,5 @@ export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
 
 alias uuidgen='uuidgen | tr "[:upper:]" "[:lower:]"'
+
+alias claude="~/.claude/local/claude"

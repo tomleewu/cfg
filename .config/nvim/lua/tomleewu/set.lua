@@ -46,3 +46,5 @@ vim.opt.expandtab = true
 vim.opt.breakindent = true
 
 vim.opt.termguicolors = true
+
+vim.opt.guicursor = "n-v-c-sm:block,i-ci-ve:ver25-iCursor,r-cr-o:hor20,t:block-blinkon500-blinkoff500-TermCursor"

@@ -77,16 +77,6 @@ return {
   },
 
   {
-    "iamcco/markdown-preview.nvim",
-    cmd = { "MarkdownPreviewToggle", "MarkdownPreview", "MarkdownPreviewStop" },
-    build = "cd app && npm install && git restore .",
-    init = function()
-      vim.g.mkdp_filetypes = { "markdown" }
-    end,
-    ft = { "markdown" },
-  },
-
-  {
     'folke/zen-mode.nvim',
     keys = {
       {
@@ -121,7 +111,6 @@ return {
         suggestion = { enabled = false },
         panel = { enabled = false },
         copilot_node_command = "/Users/tomwu/.asdf/installs/nodejs/22.9.0/bin/node",
-        copilot_model = "gpt-4o-copilot",
       })
     end,
   },
@@ -156,6 +145,6 @@ return {
 
   {
     "MeanderingProgrammer/render-markdown.nvim",
-    ft = { "markdown", "codecompanion" },
+    ft = { "markdown" },
   },
 }
