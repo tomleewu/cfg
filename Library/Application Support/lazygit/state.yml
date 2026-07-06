@@ -1,0 +1,2038 @@
+lastupdatecheck: 0
+recentrepos:
+    - /Users/tomwu
+    - /Users/tomwu/go/src/github.com/paxosglobal/pax
+    - /Users/tomwu/go/src/github.com/paxosglobal/paxos-infra
+    - /Users/tomwu/go/src/github.com/paxosglobal/arnac
+    - /Users/tomwu/go/src/github.com/paxosglobal/mpc-wallet
+    - /Users/tomwu/go/src/github.com/paxosglobal/txattest
+    - /Users/tomwu/go/src/github.com/paxosglobal/itbit-terragrunt
+    - /Users/tomwu/paxos-claude-skills
+    - /Users/tomwu/go/src/github.com/paxosglobal/common-terraform
+    - /Users/tomwu/go/src/github.com/paxosglobal/itbit-order-service
+    - /Users/tomwu/go/src/github.com/paxosglobal/sre
+    - /Users/tomwu/go/src/github.com/paxosglobal/image-builder-iac
+    - /Users/tomwu/go/src/github.com/paxosglobal/lucky13
+    - /Users/tomwu/go/src/github.com/paxosglobal/tools
+    - /Users/tomwu/go/src/github.com/paxosglobal/ledger-loadtests-launcher
+    - /Users/tomwu/go/src/github.com/paxosglobal/go-pg-fork
+    - /Users/tomwu/.local/share/nvim/lazy/vim-paper
+    - /Users/tomwu/.local/share/nvim/lazy/lsp_signature.nvim
+    - /Users/tomwu/go/src/github.com/paxosglobal/mgmt-terragrunt
+    - /Users/tomwu/.local/share/nvim/lazy/vim-test
+    - /Users/tomwu/go/src/github.com/paxosglobal/paxops-cli
+    - /Users/tomwu/go/src/github.com/paxosglobal/github-terraform
+    - /Users/tomwu/go/src/github.com/paxosglobal/agent-q
+    - /Users/tomwu/go/src/github.com/paxosglobal/devex-infra
+startuppopupversion: 5
+didshowhunkstaginghint: true
+lastversion: 0.63.0
+customcommandshistory: []
+hidecommandlog: false
+githubPullRequests:
+    /Users/tomwu: []
+    /Users/tomwu/go/src/github.com/paxosglobal/arnac:
+        - headRefName: main
+          number: 3115
+          title: Merge to release
+          state: CLOSED
+          url: https://github.com/arnac-io/arnac/pull/3115
+          headRepositoryOwner: arnac-io
+        - headRefName: main
+          number: 3013
+          title: '[infra] test'
+          state: MERGED
+          url: https://github.com/arnac-io/arnac/pull/3013
+          headRepositoryOwner: arnac-io
+        - headRefName: main
+          number: 2839
+          title: Merge to Release
+          state: MERGED
+          url: https://github.com/arnac-io/arnac/pull/2839
+          headRepositoryOwner: arnac-io
+    /Users/tomwu/go/src/github.com/paxosglobal/itbit-terragrunt:
+        - headRefName: codex/ledger-core-no-pod-split-no-data
+          number: 7413
+          title: 'STAX-2000: Split ledger CPU and memory monitors by env and service'
+          state: MERGED
+          url: https://github.com/paxosglobal/itbit-terragrunt/pull/7413
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/stax-1865-remove-gfix-no-data
+          number: 7452
+          title: 'STAX-1865: Update GFIX monitor no-data settings and evaluation delay'
+          state: MERGED
+          url: https://github.com/paxosglobal/itbit-terragrunt/pull/7452
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/remove-staging-chain-gateway-msk
+          number: 7529
+          title: Remove itbitnonprod-staging-chain-gateway-msk cluster
+          state: MERGED
+          url: https://github.com/paxosglobal/itbit-terragrunt/pull/7529
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/asm-chain-gateway-fordefi-secrets
+          number: 7482
+          title: Create chain-gateway fordefi ASM secrets for sandbox and prod
+          state: MERGED
+          url: https://github.com/paxosglobal/itbit-terragrunt/pull/7482
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/STAX-1865-market-access-paging
+          number: 7437
+          title: 'STAX-1865: Update Market-Access Monitor Priorities and Paging'
+          state: MERGED
+          url: https://github.com/paxosglobal/itbit-terragrunt/pull/7437
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/chain-gateway-webhook-cloudfront-sandbox
+          number: 7736
+          title: Add CloudFront distribution for chain-gateway Fordefi webhook (sandbox)
+          state: MERGED
+          url: https://github.com/paxosglobal/itbit-terragrunt/pull/7736
+          headRepositoryOwner: paxosglobal
+        - headRefName: add-crashloop-monitors-paxos-api-funding-api
+          number: 7711
+          title: Enable CrashLoopBackOff monitors for paxos-api and funding-api
+          state: CLOSED
+          url: https://github.com/paxosglobal/itbit-terragrunt/pull/7711
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/paxos-api-chain-gateway-kafka-read
+          number: 7679
+          title: 'CHAINS-0: Add Kafka read permissions for paxos-api on chain-gateway topic'
+          state: MERGED
+          url: https://github.com/paxosglobal/itbit-terragrunt/pull/7679
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/STAX-2082-ledger-partition-rollover-fix
+          number: 7500
+          title: 'STAX-2082: Fix ledger partition monitor rollover false page'
+          state: MERGED
+          url: https://github.com/paxosglobal/itbit-terragrunt/pull/7500
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/CHAINS-7921-staging-serverless-msk-chain-gateway
+          number: 7477
+          title: 'CHAINS-7921: Add staging serverless MSK cluster for chain-gateway'
+          state: MERGED
+          url: https://github.com/paxosglobal/itbit-terragrunt/pull/7477
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/fix-fordefi-credentials-role
+          number: 7474
+          title: 'CHAINS-0000: Fix staging chain-gateway fordefi credentials editor role'
+          state: MERGED
+          url: https://github.com/paxosglobal/itbit-terragrunt/pull/7474
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/chain-gateway-kms-signing-key
+          number: 7840
+          title: 'CHAINS-8271: Add chain-gateway KMS signing key'
+          state: MERGED
+          url: https://github.com/paxosglobal/itbit-terragrunt/pull/7840
+          headRepositoryOwner: paxosglobal
+        - headRefName: twu/chain-gateway-webhook-staging
+          number: 7764
+          title: Add CloudFront distribution for chain-gateway Fordefi webhook (staging)
+          state: MERGED
+          url: https://github.com/paxosglobal/itbit-terragrunt/pull/7764
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/chains-0-renew-fordefi-secret-edit-grant
+          number: 7882
+          title: 'CHAINS-8381: Renew chain-gateway Fordefi secret restricted editor grant'
+          state: MERGED
+          url: https://github.com/paxosglobal/itbit-terragrunt/pull/7882
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/chain-gateway-rds-iam-blockchain-team
+          number: 7837
+          title: '[codex] Grant blockchain team chain-gateway RDS IAM access'
+          state: MERGED
+          url: https://github.com/paxosglobal/itbit-terragrunt/pull/7837
+          headRepositoryOwner: paxosglobal
+        - headRefName: twu/chain-gateway-webhook-staging-dns
+          number: 7766
+          title: Add DNS CNAME for chain-gateway webhook (staging)
+          state: MERGED
+          url: https://github.com/paxosglobal/itbit-terragrunt/pull/7766
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/chain-gateway-webhook-dns-shield-sandbox
+          number: 7746
+          title: Add DNS CNAME and Shield for chain-gateway webhook (sandbox)
+          state: MERGED
+          url: https://github.com/paxosglobal/itbit-terragrunt/pull/7746
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 3137
+          title: 'ALGOS-825: fix group policies'
+          state: CLOSED
+          url: https://github.com/paxosglobal/itbit-terragrunt/pull/3137
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 2119
+          title: Add terragrunt for dev aurora-postgres-fix-edge
+          state: MERGED
+          url: https://github.com/paxosglobal/itbit-terragrunt/pull/2119
+          headRepositoryOwner: ivoadf
+        - headRefName: master
+          number: 1834
+          title: Add mdimitrov groups
+          state: MERGED
+          url: https://github.com/paxosglobal/itbit-terragrunt/pull/1834
+          headRepositoryOwner: martin-dimi
+        - headRefName: master
+          number: 1798
+          title: Add gradu to cryptocoin-admin-nonprod
+          state: MERGED
+          url: https://github.com/paxosglobal/itbit-terragrunt/pull/1798
+          headRepositoryOwner: ionutRD
+        - headRefName: codex/CHAINS-8357-chain-gateway-datadog-k8s
+          number: 7959
+          title: 'CHAINS-8357: Add chain-gateway Datadog k8s monitors'
+          state: MERGED
+          url: https://github.com/paxosglobal/itbit-terragrunt/pull/7959
+          headRepositoryOwner: paxosglobal
+        - headRefName: twu/prod-chain-gateway-webhook-2-dns-shield
+          number: 7920
+          title: 'CHAINS-8383: feat(prod): chain-gateway webhook Route53 CNAME and Shield'
+          state: MERGED
+          url: https://github.com/paxosglobal/itbit-terragrunt/pull/7920
+          headRepositoryOwner: paxosglobal
+        - headRefName: twu/prod-chain-gateway-webhook-1-cloudfront-waf
+          number: 7919
+          title: 'CHAINS-8383: feat(prod): add chain-gateway webhook CloudFront distribution and WAF rule'
+          state: MERGED
+          url: https://github.com/paxosglobal/itbit-terragrunt/pull/7919
+          headRepositoryOwner: paxosglobal
+    /Users/tomwu/go/src/github.com/paxosglobal/mpc-wallet:
+        - headRefName: automation/update-task-prod-28458530131
+          number: 3034
+          title: 'SGN-9557: deploy PROD v2.13.94 mpc-wallet and v1.3.19 signing-policy'
+          state: OPEN
+          url: https://github.com/paxosglobal/mpc-wallet/pull/3034
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 279
+          title: Back merge with Master
+          state: MERGED
+          url: https://github.com/paxosglobal/mpc-wallet/pull/279
+          headRepositoryOwner: paxosglobal
+        - headRefName: automation/update-task-prod-28463303688
+          number: 3035
+          title: 'SGN-9557: deploy PROD v2.13.94 mpc-wallet and v1.3.22 signing-policy'
+          state: OPEN
+          url: https://github.com/paxosglobal/mpc-wallet/pull/3035
+          headRepositoryOwner: paxosglobal
+    /Users/tomwu/go/src/github.com/paxosglobal/pax:
+        - headRefName: hackthon-54-raftledger
+          number: 22672
+          title: 'HACK-54: Raft Ledger initial stuff (#22669)'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/22672
+          headRepositoryOwner: paxosglobal
+        - headRefName: rfc/LGR-0_test_wide_vs_narrow_metadata_table
+          number: 43220
+          title: 'LGR-0: Test narrow vs wide metadata table'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/43220
+          headRepositoryOwner: paxosglobal
+        - headRefName: rfc/LGR-0_test_compressions
+          number: 42247
+          title: 'LGR-0: Test resource metadata compression'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/42247
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-0-chaingateway-admin-ui-polish
+          number: 58494
+          title: 'CHAINS-0: Polish chain-gateway admin Intents/Transactions tables'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/58494
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/chaingateway-manual-release
+          number: 59560
+          title: 'CHAINS-9143: Add manual transaction cancel'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/59560
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/harden-release-acceleration-recovery
+          number: 59497
+          title: 'CHAINS-0: Harden release acceleration recovery'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/59497
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-9142-pin-funded-collection-gas
+          number: 58977
+          title: 'CHAINS-9142: Send CUSTOM EIP-1559 gas override on gas-funded EVM collections'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/58977
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-9142-funding-txhash-nullif
+          number: 58962
+          title: 'CHAINS-9142: Store NULL tx_hash for un-broadcast gas-funding transactions'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/58962
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-0-erc20-sendmax-deposit-collection
+          number: 58932
+          title: 'CHAINS-0: Support send_max deposit collection for ERC-20 assets'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/58932
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-9142-classify-acceleration-fordefi-errors
+          number: 58717
+          title: 'CHAINS-9142: Classify Fordefi errors in AccelerateTransaction activity'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/58717
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 57115
+          title: '[CHAINS-9145] BTC/LTC/BCH chainscanner: full stack (streamer + indexer + publisher + chainscannerwriter + local + E2E)'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/57115
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 45292
+          title: CHAINS-6200 Add metrics for failed blocks in stellar transfers monitoring
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/45292
+          headRepositoryOwner: simonzg
+        - headRefName: master
+          number: 21789
+          title: '[testing] dont merge'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/21789
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 19143
+          title: 'LGR-868: automate generation of monthly statement summary files with accounting recon '
+          state: DRAFT
+          url: https://github.com/paxosglobal/pax/pull/19143
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 16837
+          title: 'LGR-580 - Remove tax public funding dependency and replace exchange server with wrapper '
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/16837
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-9142-erc20-collection-accounting
+          number: 59256
+          title: 'CHAINS-9142: Book ERC-20 collection accounting (match transfer effect by destination+asset)'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/59256
+          headRepositoryOwner: paxosglobal
+        - headRefName: bperreault/chains-recon-tag-network-address
+          number: 58929
+          title: 'CHAINS-9215: start tagging asset accounts with (network, address)'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/58929
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-9142-collection-accounting-fallback
+          number: 58864
+          title: 'CHAINS-9142: Book collection accounting when the deposit-collection workflow already completed'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/58864
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-9142-sign-gas-funded-collections
+          number: 58886
+          title: 'CHAINS-9142: Sign gas-funded collections and defer signing until funder lands'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/58886
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-0-odlp-chaingateway-poll-routing
+          number: 58737
+          title: 'CHAINS-0: route chain-gateway-managed networks to intent poll in ODLP liquidity manager'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/58737
+          headRepositoryOwner: paxosglobal
+        - headRefName: cursor/chains-0-noisy-onchainid-parse-warnings
+          number: 58734
+          title: 'CHAINS-0: Stop noisy on-chain id parse warnings from pre-broadcast withdrawals'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/58734
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-9142-sign-release-request
+          number: 58698
+          title: 'CHAINS-9142: Sign Fordefi release requests'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/58698
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/CHAINS-0-fix-fordefi-residual-gas-wait
+          number: 59039
+          title: 'CHAINS-0: Fix Fordefi residual gas funding waits'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/59039
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-0-erc20-sendmax-decimals-guard
+          number: 58976
+          title: 'CHAINS-0: Fail closed when ERC-20 send_max token isn''t enabled on network'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/58976
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/chains-9569-permanent-fordefi-signing
+          number: 59520
+          title: 'CHAINS-9569: Stop retrying permanent Fordefi signing failures'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/59520
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/manual-accelerate-funding-tx
+          number: 59528
+          title: 'CHAINS-0: Add manual provider transaction acceleration'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/59528
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/fix-avax-gas-funding-signing
+          number: 59441
+          title: 'CHAINS-0: Fix AVAX gas funding signing'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/59441
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-9514-funded-collection-recovery
+          number: 59268
+          title: 'CHAINS-9514: recover funded EVM collections that fail to push for insufficient gas'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/59268
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 57115
+          title: '[CHAINS-9145] BTC/LTC/BCH chainscanner: full stack (streamer + indexer + publisher + chainscannerwriter + local + E2E)'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/57115
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 45292
+          title: CHAINS-6200 Add metrics for failed blocks in stellar transfers monitoring
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/45292
+          headRepositoryOwner: simonzg
+        - headRefName: master
+          number: 21789
+          title: '[testing] dont merge'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/21789
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 19143
+          title: 'LGR-868: automate generation of monthly statement summary files with accounting recon '
+          state: DRAFT
+          url: https://github.com/paxosglobal/pax/pull/19143
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 16837
+          title: 'LGR-580 - Remove tax public funding dependency and replace exchange server with wrapper '
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/16837
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-0-rebalancer-fee-receivable
+          number: 58858
+          title: 'CHAINS-0: Add pricer-free asset-capped JIT fee receivable for chain-gateway rebalances'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/58858
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/evm-system-asset-bootstrap
+          number: 58876
+          title: 'CHAINS-0: Require configured EVM chain-gateway system addresses'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/58876
+          headRepositoryOwner: paxosglobal
+        - headRefName: cursor/ab57796f
+          number: 58704
+          title: 'CHAINS-0: Fail external-signing webhook on terminal policy rejection'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/58704
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-0-lm-chaingateway-reconcile-routing
+          number: 58635
+          title: 'CHAINS-0: reconcile chain-gateway rebalance batches via intent in the liquidity manager'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/58635
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/VULN-854-postgres-tls-verify
+          number: 58682
+          title: 'VULN-854: Add verified Postgres TLS config'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/58682
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-0-chaingateway-related-record-links
+          number: 59042
+          title: CHAINS-0 Link chain-gateway intents/transactions to related deposit/withdrawal
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/59042
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-0-lm-chaingateway-batch-routing
+          number: 58613
+          title: 'CHAINS-0: route chain-gateway-managed networks through chain-gateway in CreateHotBatch'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/58613
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-9142-fix-release-body-flat
+          number: 58618
+          title: 'CHAINS-9142: Send flat type-discriminated Fordefi release body'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/58618
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/add-chain-scanner-paxdb-dbs
+          number: 57670
+          title: 'CHAINS-0: Add chain-scanner DBs to PaxDB'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/57670
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/CHAINS-9137-gas-accounting-consumer
+          number: 57335
+          title: 'CHAINS-9137: Add prefunding accounting consumer'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/57335
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/filter-fordefi-non-chain-gateway-deposits
+          number: 55843
+          title: 'CHAINS-0: Ignore non-chain-gateway Fordefi deposits'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55843
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-0-chain-gateway-drawer-fixes
+          number: 58182
+          title: 'CHAINS-0: Polish chain-gateway admin intent/tx detail views'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/58182
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/chains-0-pax-admin-chain-gateway-nav
+          number: 58113
+          title: 'CHAINS-0: Add Chain Gateway placeholder pages to pax-admin'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/58113
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-0-fordefi-bnb-chain-mapping
+          number: 58026
+          title: 'CHAINS-0: Map BNB/BSC Fordefi chain identifiers for fee estimation'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/58026
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-0-chaingateway-rebalance-backend
+          number: 57876
+          title: 'CHAINS-0: Add chain-gateway rebalance backend for treasury rebalancer'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/57876
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/enable-bnb-dashboard-deposit-addresses
+          number: 57638
+          title: 'CHAINS-0: Enable BNB deposit instructions in dashboard'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/57638
+          headRepositoryOwner: paxosglobal
+        - headRefName: CHAINS-9134/implement-bnb-chain
+          number: 56999
+          title: 'CHAINS-9134: Add BNB chain support'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/56999
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/fix-sui-sandbox-onchainid
+          number: 55877
+          title: 'CHAINS-0: Fix SUI sandbox test funds'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55877
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-0-sendmax-collection-accounting
+          number: 55812
+          title: 'CHAINS-0: Use mined amounts for send max collection accounting'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55812
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-0-chaingateway-rebalance-integration
+          number: 57878
+          title: 'CHAINS-0: Route chain-gateway-managed network rebalances through chain-gateway'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/57878
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/chains-0-pax-admin-filters-enrichment
+          number: 58153
+          title: 'CHAINS-0: Chain-gateway admin filter dropdowns + customer enrichment'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/58153
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-0-chainpublisher-bound-relink-conflict-scan
+          number: 57849
+          title: 'CHAINS-0: Bound chainpublisher relink conflict scan to the upsert window'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/57849
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/fix-avax-usdc-asset-resolution
+          number: 57847
+          title: 'CHAINS-0: Fix AVAX USDC asset resolution'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/57847
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/CHAINS-9137-usdc-avax-prefunding
+          number: 57085
+          title: 'CHAINS-9137: Add AVAX USDC gas funding'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/57085
+          headRepositoryOwner: paxosglobal
+        - headRefName: bperreault/chains-8077-erc20-gas-sponsorship-adr
+          number: 52087
+          title: 'CHAINS-8077: ADR for ERC-20 gas sponsorship via Fordefi Gas Station'
+          state: DRAFT
+          url: https://github.com/paxosglobal/pax/pull/52087
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-0-chain-gateway-sendmax-create-intent
+          number: 55808
+          title: 'CHAINS-0: Honor send max in chain gateway create intents'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55808
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/chain-gateway-kafka-auto-topic
+          number: 55715
+          title: 'CHAINS-0: Add kafkaq auto topic creation opt-in'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55715
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-9142-fordefi-release-signer-type
+          number: 58685
+          title: 'CHAINS-9142: Send signer_type in Fordefi release body'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/58685
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-9142-fix-fordefi-release-body
+          number: 58579
+          title: 'CHAINS-9142: Fix Fordefi release body to always nest release_type'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/58579
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-0-fix-chaingateway-rebalance-pair-guard
+          number: 58501
+          title: 'CHAINS-0: fix chain-gateway rebalance pair-match guard wallet comparison'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/58501
+          headRepositoryOwner: paxosglobal
+        - headRefName: worktree-cozy-swinging-wren
+          number: 58188
+          title: 'CHAINS-9298: Chain-gateway admin intent status timeline + signing-batch badge'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/58188
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/add-bnb-chainpublisher-depth
+          number: 57675
+          title: 'CHAINS-0: Add BNB chainpublisher confirmation depth'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/57675
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/CHAINS-9137-usdc-avax-prefunding
+          number: 57085
+          title: 'CHAINS-9137: Add AVAX USDC gas funding'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/57085
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-funding-tx-external-signing
+          number: 58641
+          title: 'CHAINS-0: Sign Fordefi gas-funding transactions in chain-gateway'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/58641
+          headRepositoryOwner: paxosglobal
+        - headRefName: CHAINS-0/fix-avax-fordefi-chain-ids
+          number: 55375
+          title: 'CHAINS-0: Fix AVAX Fordefi chain identifiers'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55375
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-doge-fee-estimate-fallback
+          number: 55339
+          title: 'CHAINS-0: Pass source_address to chain-gateway EstimateFee + add Fordefi suggested-fees fallback'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55339
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/chains-0-fix-asset-tx-account-ids
+          number: 55323
+          title: 'CHAINS-0: Fix collection accounting stuck on InvalidArgument'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55323
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/chains-0-fix-avax-collection-accounting
+          number: 55590
+          title: 'CHAINS-0: Fix AVAX deposit collection accounting'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55590
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 57115
+          title: '[CHAINS-9145] BTC/LTC/BCH chainscanner: full stack (streamer + indexer + publisher + chainscannerwriter + local + E2E)'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/57115
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 45292
+          title: CHAINS-6200 Add metrics for failed blocks in stellar transfers monitoring
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/45292
+          headRepositoryOwner: simonzg
+        - headRefName: master
+          number: 21789
+          title: '[testing] dont merge'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/21789
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 19143
+          title: 'LGR-868: automate generation of monthly statement summary files with accounting recon '
+          state: DRAFT
+          url: https://github.com/paxosglobal/pax/pull/19143
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 16837
+          title: 'LGR-580 - Remove tax public funding dependency and replace exchange server with wrapper '
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/16837
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/auto-onboard-shared-hsm-withdrawal-addresses
+          number: 55515
+          title: 'CHAINS-0: Auto-onboard shared HSM withdrawal addresses'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55515
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/fordefi-address-validation
+          number: 55453
+          title: 'CHAINS-0: Validate Fordefi derived address before persisting vault'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55453
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/CHAINS-0-resolve-signing-wallet-id
+          number: 55364
+          title: 'CHAINS-0: Resolve crypto-wallet signing wallet IDs'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55364
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/chains-0-cryptowallet-getaddress-spiffe-auth
+          number: 55356
+          title: 'CHAINS-0: Allow SPIFFE auth for crypto-wallet GetAddress'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55356
+          headRepositoryOwner: paxosglobal
+        - headRefName: CHAINS-0-avax-fordefi-gas-fee
+          number: 55624
+          title: 'CHAINS-0: Book chain-gateway withdrawal fees from Fordefi'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55624
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/CHAINS-0-fix-sui-policy-units
+          number: 55373
+          title: 'CHAINS-0: Fix SUI policy amount units'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55373
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/ignore-claude-scheduled-lock
+          number: 55337
+          title: 'DEV-0: Ignore Claude scheduled task lock file'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55337
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/chains-0-onboard-address-before-collection
+          number: 55330
+          title: 'CHAINS-0: Onboard deposit address before collection EstimateFee'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55330
+          headRepositoryOwner: paxosglobal
+        - headRefName: twu/utxo-attestation-involved-org-key
+          number: 55327
+          title: 'CHAINS-0: Support UTXO attestation signer key fallback'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55327
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/chains-0-reverted-fee-accounting
+          number: 55319
+          title: 'CHAINS-0: Record fee for reverted collection transactions'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55319
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/chains-0-collection-accounting
+          number: 55240
+          title: 'CHAINS-0: Add accounting for deposit collection (asset tx + fee)'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55240
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/bootstrap-chain-gateway-withdrawal-addresses
+          number: 55717
+          title: 'CHAINS-0: Bootstrap chain-gateway withdrawal accounts from paxos-api'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55717
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/chains-8663-fordefi-webhook-dlq-publish
+          number: 55667
+          title: 'CHAINS-8773: Add Fordefi webhook DLQ inspect and replay flows'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55667
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/chains-8663-fordefi-webhook-dlq-publish
+          number: 55611
+          title: CHAINS-8663 Publish Fordefi webhook DLQ events
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55611
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 57115
+          title: '[CHAINS-9145] BTC/LTC/BCH chainscanner: full stack (streamer + indexer + publisher + chainscannerwriter + local + E2E)'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/57115
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 45292
+          title: CHAINS-6200 Add metrics for failed blocks in stellar transfers monitoring
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/45292
+          headRepositoryOwner: simonzg
+        - headRefName: master
+          number: 21789
+          title: '[testing] dont merge'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/21789
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 19143
+          title: 'LGR-868: automate generation of monthly statement summary files with accounting recon '
+          state: DRAFT
+          url: https://github.com/paxosglobal/pax/pull/19143
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 16837
+          title: 'LGR-580 - Remove tax public funding dependency and replace exchange server with wrapper '
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/16837
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/fix-avax-shared-hsm-bootstrap
+          number: 55511
+          title: 'CHAINS-0: Bootstrap AVAX shared HSM addresses'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55511
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/chains-0-scheme-aware-onboard-address
+          number: 55336
+          title: 'CHAINS-0: Make address onboarding scheme-aware'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55336
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/avax-fee-fallback-reverted
+          number: 55504
+          title: 'CHAINS-0: Fix AVAX fee fallback for reverted Predict'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55504
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/doge-utxo-signing-source
+          number: 55413
+          title: 'CHAINS-0: Parse UTXO signing addresses from Fordefi effects'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55413
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-suggested-fees-multichain
+          number: 55365
+          title: 'CHAINS-0: Extend chain-gateway suggested-fees fallback to EVM networks'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55365
+          headRepositoryOwner: paxosglobal
+        - headRefName: CHAINS-0-doge-multi-input-utxo-signing
+          number: 55612
+          title: 'CHAINS-0: Support multi-input UTXO signing'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55612
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/fix-fordefi-evm-signature-format
+          number: 55539
+          title: 'CHAINS-0: Normalize Fordefi EVM signatures'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55539
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/avax-fee-source-address
+          number: 55457
+          title: 'CHAINS-0: Pass withdrawal source address to fee quotes'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55457
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/fix-evm-typed-tx-policy-decode
+          number: 55381
+          title: 'CHAINS-0: Support typed EVM policy transaction decoding'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55381
+          headRepositoryOwner: paxosglobal
+        - headRefName: tw/CHAINS-8560-broadcast-already-exists
+          number: 54449
+          title: 'CHAINS-8560: Treat CCS AlreadyExists as idempotent success in BroadcastWithdrawal'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/54449
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/chains-8533-fix-hot-withdrawal-retry-broadcast
+          number: 54277
+          title: 'CHAINS-8533: Fix hot withdrawal retry attempts never broadcasting to CCS'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/54277
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 57115
+          title: '[CHAINS-9145] BTC/LTC/BCH chainscanner: full stack (streamer + indexer + publisher + chainscannerwriter + local + E2E)'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/57115
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 45292
+          title: CHAINS-6200 Add metrics for failed blocks in stellar transfers monitoring
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/45292
+          headRepositoryOwner: simonzg
+        - headRefName: master
+          number: 21789
+          title: '[testing] dont merge'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/21789
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 19143
+          title: 'LGR-868: automate generation of monthly statement summary files with accounting recon '
+          state: DRAFT
+          url: https://github.com/paxosglobal/pax/pull/19143
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 16837
+          title: 'LGR-580 - Remove tax public funding dependency and replace exchange server with wrapper '
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/16837
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 57115
+          title: '[CHAINS-9145] BTC/LTC/BCH chainscanner: full stack (streamer + indexer + publisher + chainscannerwriter + local + E2E)'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/57115
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 45292
+          title: CHAINS-6200 Add metrics for failed blocks in stellar transfers monitoring
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/45292
+          headRepositoryOwner: simonzg
+        - headRefName: master
+          number: 21789
+          title: '[testing] dont merge'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/21789
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 19143
+          title: 'LGR-868: automate generation of monthly statement summary files with accounting recon '
+          state: DRAFT
+          url: https://github.com/paxosglobal/pax/pull/19143
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 16837
+          title: 'LGR-580 - Remove tax public funding dependency and replace exchange server with wrapper '
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/16837
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/STAX-2414
+          number: 52740
+          title: 'STAX-2414: [codex] Extract common Postgres partition runner'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/52740
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 57115
+          title: '[CHAINS-9145] BTC/LTC/BCH chainscanner: full stack (streamer + indexer + publisher + chainscannerwriter + local + E2E)'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/57115
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 45292
+          title: CHAINS-6200 Add metrics for failed blocks in stellar transfers monitoring
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/45292
+          headRepositoryOwner: simonzg
+        - headRefName: master
+          number: 21789
+          title: '[testing] dont merge'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/21789
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 19143
+          title: 'LGR-868: automate generation of monthly statement summary files with accounting recon '
+          state: DRAFT
+          url: https://github.com/paxosglobal/pax/pull/19143
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 16837
+          title: 'LGR-580 - Remove tax public funding dependency and replace exchange server with wrapper '
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/16837
+          headRepositoryOwner: paxosglobal
+        - headRefName: ledger-copy-impl
+          number: 47679
+          title: COPY-based app-side ledger batching impl
+          state: DRAFT
+          url: https://github.com/paxosglobal/pax/pull/47679
+          headRepositoryOwner: paxosglobal
+        - headRefName: pg-highthroughput-test-2
+          number: 42290
+          title: Pg highthroughput test 2
+          state: DRAFT
+          url: https://github.com/paxosglobal/pax/pull/42290
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/chain-gateway-chainscanner-registration
+          number: 53903
+          title: 'CHAINS-8434: Register EVM deposit addresses with chain-scanner synchronously'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/53903
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 57115
+          title: '[CHAINS-9145] BTC/LTC/BCH chainscanner: full stack (streamer + indexer + publisher + chainscannerwriter + local + E2E)'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/57115
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 45292
+          title: CHAINS-6200 Add metrics for failed blocks in stellar transfers monitoring
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/45292
+          headRepositoryOwner: simonzg
+        - headRefName: master
+          number: 21789
+          title: '[testing] dont merge'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/21789
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 19143
+          title: 'LGR-868: automate generation of monthly statement summary files with accounting recon '
+          state: DRAFT
+          url: https://github.com/paxosglobal/pax/pull/19143
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 16837
+          title: 'LGR-580 - Remove tax public funding dependency and replace exchange server with wrapper '
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/16837
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 57115
+          title: '[CHAINS-9145] BTC/LTC/BCH chainscanner: full stack (streamer + indexer + publisher + chainscannerwriter + local + E2E)'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/57115
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 45292
+          title: CHAINS-6200 Add metrics for failed blocks in stellar transfers monitoring
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/45292
+          headRepositoryOwner: simonzg
+        - headRefName: master
+          number: 21789
+          title: '[testing] dont merge'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/21789
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 19143
+          title: 'LGR-868: automate generation of monthly statement summary files with accounting recon '
+          state: DRAFT
+          url: https://github.com/paxosglobal/pax/pull/19143
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 16837
+          title: 'LGR-580 - Remove tax public funding dependency and replace exchange server with wrapper '
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/16837
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 57115
+          title: '[CHAINS-9145] BTC/LTC/BCH chainscanner: full stack (streamer + indexer + publisher + chainscannerwriter + local + E2E)'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/57115
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 45292
+          title: CHAINS-6200 Add metrics for failed blocks in stellar transfers monitoring
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/45292
+          headRepositoryOwner: simonzg
+        - headRefName: master
+          number: 21789
+          title: '[testing] dont merge'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/21789
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 19143
+          title: 'LGR-868: automate generation of monthly statement summary files with accounting recon '
+          state: DRAFT
+          url: https://github.com/paxosglobal/pax/pull/19143
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 16837
+          title: 'LGR-580 - Remove tax public funding dependency and replace exchange server with wrapper '
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/16837
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 57115
+          title: '[CHAINS-9145] BTC/LTC/BCH chainscanner: full stack (streamer + indexer + publisher + chainscannerwriter + local + E2E)'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/57115
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 45292
+          title: CHAINS-6200 Add metrics for failed blocks in stellar transfers monitoring
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/45292
+          headRepositoryOwner: simonzg
+        - headRefName: master
+          number: 21789
+          title: '[testing] dont merge'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/21789
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 19143
+          title: 'LGR-868: automate generation of monthly statement summary files with accounting recon '
+          state: DRAFT
+          url: https://github.com/paxosglobal/pax/pull/19143
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 16837
+          title: 'LGR-580 - Remove tax public funding dependency and replace exchange server with wrapper '
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/16837
+          headRepositoryOwner: paxosglobal
+        - headRefName: CHAINS-7976/create-transactions-table
+          number: 51519
+          title: 'CHAINS-7976: Add transactions table migration for chain-gateway'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/51519
+          headRepositoryOwner: paxosglobal
+        - headRefName: bperreault/recon-v2-adr
+          number: 53697
+          title: 'ADR: Recon V2 — Balance Reconciliation for Fordefi and Chain-Scanner Chains'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/53697
+          headRepositoryOwner: paxosglobal
+        - headRefName: CHAINS-8299/chain-gateway-fee-estimation
+          number: 52701
+          title: 'CHAINS-8299: Use chain-gateway EstimateFee for withdrawal fees'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/52701
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 57115
+          title: '[CHAINS-9145] BTC/LTC/BCH chainscanner: full stack (streamer + indexer + publisher + chainscannerwriter + local + E2E)'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/57115
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 45292
+          title: CHAINS-6200 Add metrics for failed blocks in stellar transfers monitoring
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/45292
+          headRepositoryOwner: simonzg
+        - headRefName: master
+          number: 21789
+          title: '[testing] dont merge'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/21789
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 19143
+          title: 'LGR-868: automate generation of monthly statement summary files with accounting recon '
+          state: DRAFT
+          url: https://github.com/paxosglobal/pax/pull/19143
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 16837
+          title: 'LGR-580 - Remove tax public funding dependency and replace exchange server with wrapper '
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/16837
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 57115
+          title: '[CHAINS-9145] BTC/LTC/BCH chainscanner: full stack (streamer + indexer + publisher + chainscannerwriter + local + E2E)'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/57115
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 45292
+          title: CHAINS-6200 Add metrics for failed blocks in stellar transfers monitoring
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/45292
+          headRepositoryOwner: simonzg
+        - headRefName: master
+          number: 21789
+          title: '[testing] dont merge'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/21789
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 19143
+          title: 'LGR-868: automate generation of monthly statement summary files with accounting recon '
+          state: DRAFT
+          url: https://github.com/paxosglobal/pax/pull/19143
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 16837
+          title: 'LGR-580 - Remove tax public funding dependency and replace exchange server with wrapper '
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/16837
+          headRepositoryOwner: paxosglobal
+        - headRefName: bperreault/chains-8077-chain-gateway-deposit-consumer
+          number: 52078
+          title: 'CHAINS-8077: Add chain-gateway Kafka deposit consumer'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/52078
+          headRepositoryOwner: paxosglobal
+        - headRefName: bperreault/fordefi-transaction-model-docs
+          number: 51910
+          title: Fordefi transaction model reference docs
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/51910
+          headRepositoryOwner: paxosglobal
+        - headRefName: CHAINS-7976/transaction-model-repository
+          number: 51524
+          title: 'CHAINS-7979: Add transaction repository for chain-gateway'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/51524
+          headRepositoryOwner: paxosglobal
+        - headRefName: fix/rewards-get-attribution-partner-nil-deref
+          number: 54355
+          title: 'CHAINS-8554: return NotFound on missing attribution partner'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/54355
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/CHAINS-8533-cancel-script-force-flag
+          number: 54276
+          title: 'CHAINS-8533: Add -force flag to cancel-crypto-withdrawals script'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/54276
+          headRepositoryOwner: paxosglobal
+        - headRefName: CHAINS-8534-update-submodule
+          number: 54238
+          title: 'CHAINS-8534: Update paxos-token-contract-internal submodule for axios 1.15.0'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/54238
+          headRepositoryOwner: paxosglobal
+        - headRefName: ao-1070-composite-tx-rpc-3a
+          number: 51804
+          title: 'AO-1070: Add CreateCompositeTx accounting method'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/51804
+          headRepositoryOwner: paxosglobal
+        - headRefName: CHAINS-7976/transaction-model-repository
+          number: 51524
+          title: 'CHAINS-7979: Add transaction repository for chain-gateway'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/51524
+          headRepositoryOwner: paxosglobal
+        - headRefName: forge/blockchain/pax-service-artifacts-for-chain-gateway
+          number: 50736
+          title: 'FORGE-0: chain-gateway Forge artifacts for the Pax Service product'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/50736
+          headRepositoryOwner: paxosglobal
+        - headRefName: opimistic-create_balance_tx
+          number: 44966
+          title: 'IDK-0: Write before read in create_balance_tx'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/44966
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/chain-gateway-outbound-timeouts
+          number: 54758
+          title: 'CG-0: Add outbound gRPC call timeouts'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/54758
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/chains-0-truncate-collection-decimals
+          number: 55272
+          title: 'CHAINS-0: Truncate collection amount to asset decimal precision'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55272
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/chains-0-fix-deposit-collection-trigger
+          number: 55255
+          title: 'CHAINS-0: Fix deposit collection trigger for chain-scanner deposits'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55255
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/timestamp-fordefi-webhook-ordering
+          number: 55208
+          title: 'CHAINS-0: Order Fordefi webhook progress by timestamp'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/55208
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/fix-stuck-state
+          number: 55177
+          title: 'CHAINS-0: Fix Fordefi webhook state advancement'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55177
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/CHAINS-8668-doge-mainnet-chain-id-override
+          number: 55142
+          title: 'CHAINS-8668: Use Dogecoin mainnet chain ID in non-prod'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55142
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-8606-add-batch3-networks-to-withdrawal-address-options
+          number: 54765
+          title: 'CHAINS-8606: Add DOGE, AVAX, SUI to b2b withdrawal address network options'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/54765
+          headRepositoryOwner: paxosglobal
+        - headRefName: cursor/cg-sui-createintent
+          number: 54715
+          title: 'CG-0: Support SUI in chain-gateway CreateIntent Fordefi payload'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/54715
+          headRepositoryOwner: paxosglobal
+        - headRefName: worktree-spicy-honking-sketch
+          number: 55226
+          title: 'CHAINS-0: gate Fordefi webhooks on last_state_change_at watermark'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55226
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/chain-gateway-chain-address-provider
+          number: 55059
+          title: 'CHAINS-8675: Support per-network chain-gateway address provider selection'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55059
+          headRepositoryOwner: paxosglobal
+        - headRefName: cg-0/fix-orphaned-pending-intents
+          number: 54724
+          title: 'CG-0: Build Fordefi payload before persisting intent in CreateIntent'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/54724
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/skip-cg-native-networks-in-ccs-market-fee-cache
+          number: 54635
+          title: 'CG-0: skip chain-gateway-managed networks in CCS market fee cache'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/54635
+          headRepositoryOwner: paxosglobal
+        - headRefName: paxdb-chain-gateway
+          number: 54474
+          title: 'CG-0: Add chain-gateway database to paxdb'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/54474
+          headRepositoryOwner: paxosglobal
+        - headRefName: cg-0/log-refid-in-acquire-address-error
+          number: 54473
+          title: 'CG-0: Include ref_id and wallet_id in AcquireAddresses error'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/54473
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/chainscanner-invalid-network-dlq
+          number: 55171
+          title: 'CHAINS-8578: Reject invalid chain-scanner event networks'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/55171
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/enable-avax-chainscanner-consumer
+          number: 55168
+          title: 'CHAINS-8578: Enable AVAX chain-scanner deposit consumer'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55168
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/chains-8572-atomic-upsert-block-chaining
+          number: 54709
+          title: 'CHAINS-8572: Make UpsertBlockChaining atomic with ON CONFLICT DO NOTHING'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/54709
+          headRepositoryOwner: paxosglobal
+        - headRefName: CHAINS-fordefi-create-vault-conflict-recovery
+          number: 54665
+          title: 'CHAINS-8588: Recover from Fordefi CreateVault derivation-path conflicts'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/54665
+          headRepositoryOwner: paxosglobal
+        - headRefName: CHAINS-8569/chain-gateway-fordefi-signer-announce-only
+          number: 54662
+          title: 'CHAINS-8569: Fordefi KMS signer announce-only bootstrap mode'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/54662
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/stax-2508-skip-market-data-smoke
+          number: 54643
+          title: 'STAX-2508: skip TestMarketData_HTTP during enum-rename rollout'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/54643
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/deposit-collection-bootstrap-asset-account
+          number: 54613
+          title: 'CG-0: Bootstrap withdrawal asset account during deposit collection'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/54613
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/chains-0-utxo-transfer-effects-from-outputs
+          number: 55235
+          title: 'CHAINS-0: Synthesize transfer effects from UTXO outputs for deposit detection'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/55235
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/STAX-1912-fix-venue-profile-id-panic
+          number: 55268
+          title: 'STAX-1912: Don''t panic when an optional venue profile ID is not configured'
+          state: CLOSED
+          url: https://github.com/paxosglobal/pax/pull/55268
+          headRepositoryOwner: paxosglobal
+        - headRefName: cg-0/chain-gateway-resolve-wallet-id
+          number: 54742
+          title: 'CG-0: resolve logical wallet names before calling crypto-wallet'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/54742
+          headRepositoryOwner: paxosglobal
+        - headRefName: CHAINS-8569/chain-gateway-kms-fordefi-request-signer
+          number: 54656
+          title: 'CHAINS-8569: wire KMS-backed Fordefi request signer'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/54656
+          headRepositoryOwner: paxosglobal
+        - headRefName: tw/CHAINS-8439-split-wallet-provider
+          number: 54555
+          title: 'CHAINS-8439: Split wallet_provider into ingest_provider and outflow_provider'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/54555
+          headRepositoryOwner: paxosglobal
+        - headRefName: tw/VULN-613-fast-xml-parser
+          number: 54446
+          title: 'VULN-613: Bump transitive fast-xml-parser past CVE-2026-33036'
+          state: MERGED
+          url: https://github.com/paxosglobal/pax/pull/54446
+          headRepositoryOwner: paxosglobal
+    /Users/tomwu/go/src/github.com/paxosglobal/paxos-infra:
+        - headRefName: STAX-0_test_copy_batcher
+          number: 28740
+          title: 'STAX-0: Test copy batcher'
+          state: OPEN
+          url: https://github.com/paxosglobal/paxos-infra/pull/28740
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/chains-9134-enable-bnb-chain-scanner
+          number: 34851
+          title: 'CHAINS-9134: Enable BNB chain-scanner config'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/34851
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-prod-chain-gateway-paxos-api
+          number: 34011
+          title: 'CHAINS-0: Enable AVAX/DOGE/SUI in prod (chain-gateway + paxos-api + platform-global)'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/34011
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/prod-paxos-api-cg-bootstrap
+          number: 33872
+          title: 'CHAINS-0: Enable prod paxos-api chain-gateway bootstrap'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/33872
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-sandbox-restrict-batch3-customers
+          number: 33828
+          title: 'CHAINS-0: Restrict AVAX/DOGE/SUI to single test customer in sandbox'
+          state: CLOSED
+          url: https://github.com/paxosglobal/paxos-infra/pull/33828
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/fix-staging-auth-migrations-setrole
+          number: 33801
+          title: 'MESG-4402: Keep staging auth migrations on primary cluster'
+          state: CLOSED
+          url: https://github.com/paxosglobal/paxos-infra/pull/33801
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/fix-enterprise-auth-staging-rds-proxy-wrapper
+          number: 33786
+          title: 'MESG-4402: Force RDS proxy mode for staging auth Lambdas'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/33786
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/configure-avax-system-asset-address
+          number: 33647
+          title: '[codex] Configure chain-gateway AVAX system asset address'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/33647
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/CHAINS-9137-chain-gateway-prefund-wallet-mapping
+          number: 35030
+          title: 'CHAINS-9137: Add chain-gateway prefund wallet mapping'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/35030
+          headRepositoryOwner: paxosglobal
+        - headRefName: disable-gubernator-staging
+          number: 33932
+          title: Disable gubernator in ledger-core staging
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/33932
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/paxos-api-avax-system-address-override
+          number: 33871
+          title: 'CHAINS-0: Configure paxos-api AVAX system withdrawal address'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/33871
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/revert-chain-gateway-debug-logging
+          number: 33858
+          title: 'CHAINS-0: Revert chain-gateway debug logging'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/33858
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/enable-paxos-api-cg-bootstrap
+          number: 33857
+          title: 'CHAINS-0: Enable paxos-api chain-gateway bootstrap in staging and sandbox'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/33857
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-sandbox-conversions-batch3
+          number: 33839
+          title: 'CHAINS-0: Add AVAX/DOGE/SUI to transfers conversions config in sandbox'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/33839
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/chain-gateway-integrity-key-bootstrap
+          number: 33782
+          title: 'CHAINS-0: Add chain-gateway cryptowallet address for key bootstrap'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/33782
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/chain-gateway-debug-logging
+          number: 33778
+          title: 'CHAINS-0: Enable chain-gateway debug logging'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/33778
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-prod-avax-chain-scanner
+          number: 34006
+          title: 'CHAINS-0: Enable AVAX chain-scanner in prod'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/34006
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-sandbox-assets-config-batch3
+          number: 33956
+          title: 'CHAINS-0: Add AVAX/DOGE/SUI to PAX_ASSETS_CONFIGURATION in sandbox'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/33956
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/sandbox-doge-mainnet-address
+          number: 33861
+          title: 'CHAINS-0: Enable DOGE mainnet address encoding in sandbox'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/33861
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-sandbox-chain-gateway-real-signing
+          number: 33663
+          title: 'CHAINS-0: Enable chain-gateway real signing + AVAX/DOGE/SUI in sandbox'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/33663
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-0-chainstreamer-sandbox-quicknode-bnb
+          number: 35496
+          title: 'CHAINS-0: Add quicknode-bnb streamer to sandbox chainstreamer'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/35496
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 297
+          title: '[CD] Automated rebase from master'
+          state: CLOSED
+          url: https://github.com/paxosglobal/paxos-infra/pull/297
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 295
+          title: '[CD] Automated rebase from master'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/295
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 293
+          title: '[CD] Automated rebase from master'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/293
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 291
+          title: Merge master into release/dev
+          state: CLOSED
+          url: https://github.com/paxosglobal/paxos-infra/pull/291
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-0-chainpublisher-staging-throttle-linker
+          number: 35367
+          title: 'CHAINS-0: Throttle chainpublisher staging link recovery to relieve DB CPU'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/35367
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 297
+          title: '[CD] Automated rebase from master'
+          state: CLOSED
+          url: https://github.com/paxosglobal/paxos-infra/pull/297
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 295
+          title: '[CD] Automated rebase from master'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/295
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 293
+          title: '[CD] Automated rebase from master'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/293
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 291
+          title: Merge master into release/dev
+          state: CLOSED
+          url: https://github.com/paxosglobal/paxos-infra/pull/291
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/enable-bnb-quicknode-chainstreamer
+          number: 35279
+          title: 'CHAINS-0: Add QuickNode BNB chainstreamer provider'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/35279
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/staging-chain-gateway-cryptowallet
+          number: 35275
+          title: 'CHAINS-0: Use cryptowallet signing in staging chain-gateway'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/35275
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/enable-bnb-b2b-staging
+          number: 35253
+          title: 'CHAINS-0: Enable BNB in B2B staging assets'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/35253
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/fix-chainindexer-bnb-rpc-provider
+          number: 35032
+          title: 'CHAINS-0: Fix chainindexer BNB RPC provider'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/35032
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-0-chainpublisher-staging-revert-linker-throttle
+          number: 35490
+          title: 'CHAINS-0: Revert chainpublisher staging link-recovery throttle'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/35490
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-0-chainpublisher-staging-rds-scale-up
+          number: 35364
+          title: 'CHAINS-0: Scale up chainpublisher staging Aurora writer to db.r5.xlarge'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/35364
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/enable-bnb-chain-scanner-deposits
+          number: 35088
+          title: 'CHAINS-0: Enable BNB chain-scanner deposits in staging'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/35088
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-0-add-eng-org-batch4-allowlist
+          number: 35555
+          title: 'CHAINS-0: Add Paxos Engineering org to staging BNB allowlist'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/35555
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/set-staging-chainpublisher-linker-batch-size
+          number: 35315
+          title: 'CHAINS-0: Increase staging chainpublisher linker batch size'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/35315
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/usdc-avax-prefund-config
+          number: 35175
+          title: 'CHAINS-0: Configure AVAX gas funder addresses'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/35175
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/enable-bnb-staging-platform-testing
+          number: 35173
+          title: 'CHAINS-0: Enable BNB staging platform testing'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/35173
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-0-enable-bnb-chain-gateway-collection
+          number: 35492
+          title: 'CHAINS-0: Enable chain-gateway BNB deposit collection (all envs)'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/35492
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/enable-bnb-b2b-chain-gate
+          number: 35256
+          title: 'CHAINS-0: Enable BNB staging transfer gates'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/35256
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/enable-bnb-staging-dashboard
+          number: 35251
+          title: 'CHAINS-0: Enable BNB deposits in staging dashboard'
+          state: CLOSED
+          url: https://github.com/paxosglobal/paxos-infra/pull/35251
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/avax-prefund-rebalancer-config
+          number: 35214
+          title: 'CHAINS-0: Add staging AVAX prefund rebalancer config'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/35214
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/paxos-api-chain-gateway-kafka-consumer
+          number: 31702
+          title: Add chain-gateway Kafka deposit consumer config for funding-api
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/31702
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/revert-paxos-api-data-eng-kafka-v2
+          number: 31699
+          title: Revert paxos-api data-eng MSK kafka broker config
+          state: CLOSED
+          url: https://github.com/paxosglobal/paxos-infra/pull/31699
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/CHAINS-7923-chain-gateway-smoke-tests-staging
+          number: 31046
+          title: 'CHAINS-7923: Enable chain-gateway smoke tests in staging'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/31046
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/refid-cleanup-prod-sleep-1s
+          number: 30598
+          title: 'STAX-1876: Set RefID cleanup sleep duration to 1s in prod'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/30598
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/STAX-1662-remove-ledger-balance-services
+          number: 31028
+          title: 'STAX-1662: Remove Ledger balance snapshotter and tx importer'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/31028
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/disable-refid-cleanup-prod
+          number: 31191
+          title: 'STAX-1876: Disable RefID cleanup job in prod'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/31191
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/STAX-1662-remove-ledger-balance-services
+          number: 31028
+          title: 'STAX-1662: Remove Ledger balance snapshotter and tx importer'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/31028
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/CHAINS-7974-setup-chain-gateway-temporal-workers
+          number: 30942
+          title: 'CHAINS-7974: Add chain-gateway Temporal worker deployment'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/30942
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/add-blockchain-sme-member
+          number: 30608
+          title: Add tom.wu to blockchain SME team
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/30608
+          headRepositoryOwner: paxosglobal
+        - headRefName: STAX-1876_enable_refid_cleanup_staging
+          number: 30156
+          title: 'STAX-1876: Enable RefID cleanup job in staging/sandbox'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/30156
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/revert-paxos-api-kafka-from-master
+          number: 31701
+          title: Revert paxos-api data-eng MSK kafka broker config
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/31701
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/chain-gateway-paxos-api-data-eng-kafka
+          number: 31671
+          title: Add data-eng MSK kafka broker config for chain-gateway and paxos-api
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/31671
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/CHAINS-7908-chain-gateway-rds-iam-permissions
+          number: 30813
+          title: 'CHAINS-7908: Restore chain-gateway DB permissions for RDS IAM auth'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/30813
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/enable-ref-id-cleanup-prod
+          number: 30594
+          title: 'STAX-1876: Enable RefID cleanup job for ledger-partition-creator in prod'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/30594
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/chain-gateway-msk-permissions
+          number: 31529
+          title: 'CHAINS-0: Add Kafka MSK permissions for chain-gateway'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/31529
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/CHAINS-7923-chain-gateway-go-smoke-wiring
+          number: 31057
+          title: 'CHAINS-7923: Wire chain-gateway staging rollout smoke tests to Go canary checks'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/31057
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/fordefi-istio
+          number: 30824
+          title: 'CHAINS-7913: Allow Fordefi egress from chain-gateway'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/30824
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/CHAINS-7908-align-chain-gateway-namespace
+          number: 30763
+          title: 'CHAINS-7908: Create chain-gateway IRSA roles without DB permissions'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/30763
+          headRepositoryOwner: paxosglobal
+        - headRefName: forge/blockchain/pax-service-artifacts-for-chain-gateway
+          number: 30610
+          title: 'FORGE-0: chain-gateway Forge artifacts for the Pax Service product'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/30610
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/CHAINS-7982-chain-gateway-smoketest-env-vars
+          number: 32383
+          title: 'CHAINS-7982: Add smoke test env vars for chain-gateway staging'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/32383
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/enable-staging-avax-sui-doge
+          number: 32177
+          title: '[codex] Enable staging AVAX, DOGE, and SUI deposit networks'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/32177
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/chain-gateway-fordefi-webhook-istio
+          number: 31863
+          title: Add Istio routing for Fordefi webhook on chain-gateway (sandbox)
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/31863
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/remove-tom-wu-brokerage-oncall
+          number: 31780
+          title: Remove tom.wu from brokerage
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/31780
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/chainscanner-avalanche-staging-sandbox
+          number: 32583
+          title: 'CHAINS-8424: Add Avalanche C-Chain support to chain-scanner in staging'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/32583
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/chain-gateway-integrity-signing-key-env
+          number: 32266
+          title: 'CHAINS-8271: Wire chain-gateway integrity signing key env var'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/32266
+          headRepositoryOwner: paxosglobal
+        - headRefName: enable-chain-gateway-withdrawals-staging
+          number: 32076
+          title: Enable chain-gateway withdrawal path in staging
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/32076
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 297
+          title: '[CD] Automated rebase from master'
+          state: CLOSED
+          url: https://github.com/paxosglobal/paxos-infra/pull/297
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 295
+          title: '[CD] Automated rebase from master'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/295
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 293
+          title: '[CD] Automated rebase from master'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/293
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 291
+          title: Merge master into release/dev
+          state: CLOSED
+          url: https://github.com/paxosglobal/paxos-infra/pull/291
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/chain-gateway-staging-crypto-wallet-grpc-address
+          number: 32189
+          title: '[codex] Enable chain-gateway staging PoC signer'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/32189
+          headRepositoryOwner: paxosglobal
+        - headRefName: chain-gateway-staging-webhook-ingress
+          number: 31963
+          title: Enable fordefi webhook ingress for chain-gateway in staging
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/31963
+          headRepositoryOwner: paxosglobal
+        - headRefName: fix/chain-gateway-duplicate-serviceentry-port
+          number: 31879
+          title: Fix duplicate ServiceEntry port name for chain-gateway
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/31879
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/enable-deposit-collection-staging
+          number: 32128
+          title: Enable deposit collection on paxos-api/funding-api in staging
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/32128
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/enable-ledger-migrations-prod-auto-promote
+          number: 33077
+          title: 'CHAINS-0: Enable freezable auto-promotion for ledger-migrations sandbox/prod'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/33077
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/enable-issuance-lz-dvn-killswitch-prod
+          number: 33032
+          title: 'CHAINS-0: Enable ISSUANCE_LZ_DVN_KILLSWITCH in itbitprod prod'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/33032
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/fix-avax-indexer-provider-id
+          number: 32695
+          title: 'CHAINS-8424: Fix chainindexer AVAX RPC URL key to match streamer provider ID'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/32695
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 297
+          title: '[CD] Automated rebase from master'
+          state: CLOSED
+          url: https://github.com/paxosglobal/paxos-infra/pull/297
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 295
+          title: '[CD] Automated rebase from master'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/295
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 293
+          title: '[CD] Automated rebase from master'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/293
+          headRepositoryOwner: paxosglobal
+        - headRefName: master
+          number: 291
+          title: Merge master into release/dev
+          state: CLOSED
+          url: https://github.com/paxosglobal/paxos-infra/pull/291
+          headRepositoryOwner: paxosglobal
+        - headRefName: chain-gateway-aws-kms-enclave-account-id
+          number: 32484
+          title: 'chain-gateway: set AWS_KMS_ENCLAVE_ACCOUNT_ID in Helm values'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/32484
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/chain-gateway-poc-signer-staging
+          number: 32339
+          title: Set chain-gateway address provider to POC_SIGNER in staging
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/32339
+          headRepositoryOwner: paxosglobal
+        - headRefName: chain-gateway-align-smoke-test-binary
+          number: 32487
+          title: 'chain-gateway: align smoke test TEST_BINARY with pax unified binary'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/32487
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-0-doge-mainnet-address-staging
+          number: 33608
+          title: 'CHAINS-0: Enable DOGE mainnet address encoding in staging'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/33608
+          headRepositoryOwner: paxosglobal
+        - headRefName: CHAINS-0/disable-falconx-bravo-venue-staging
+          number: 33519
+          title: 'CHAINS-0: Disable FalconX Bravo venue in staging, sandbox, and prod'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/33519
+          headRepositoryOwner: paxosglobal
+        - headRefName: chains-0-enable-avax-chain-scanner-deposits-staging
+          number: 33457
+          title: 'CHAINS-0: Enable AVAX on chain-scanner deposit consumer in staging'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/33457
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/CHAINS-0-chainindexer-allow-chain-gateway
+          number: 33439
+          title: 'CHAINS-0: authorize chain-gateway in chainindexer restrictedIngress'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/33439
+          headRepositoryOwner: paxosglobal
+        - headRefName: worktree-cozy-knitting-tulip
+          number: 33536
+          title: 'CHAINS-0: Enable SUI cryptowallet signing in chain-gateway staging'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/33536
+          headRepositoryOwner: paxosglobal
+        - headRefName: CHAINS-8674-remove-dead-verifier-envvars
+          number: 33367
+          title: 'CHAINS-8674: remove dead CHAIN_PUBLISHER_VERIFIER_RPC_* envvars'
+          state: CLOSED
+          url: https://github.com/paxosglobal/paxos-infra/pull/33367
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/smoke-tests-json-logs
+          number: 33081
+          title: 'CHAINS-0: Enable JSON logs for chain-gateway smoke tests'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/33081
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/CHAINS-0-chain-gateway-split-grpc-p99-gate
+          number: 33189
+          title: 'CHAINS-8604: chain-gateway: split deploy gate gRPC p99 into fast + chain-bound buckets'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/33189
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu-paxos/chains-0-chain-gateway-onboard-address-istio
+          number: 33544
+          title: 'CHAINS-0: Allow paxos-api to call chain-gateway OnboardAddress'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/33544
+          headRepositoryOwner: paxosglobal
+        - headRefName: chain-gateway-autosync-staging
+          number: 33539
+          title: 'CHAINS-0: Enable autoSync for chain-gateway staging ArgoCD app'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/33539
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/CHAINS-8668-doge-mainnet-chain-id-override
+          number: 33423
+          title: 'CHAINS-8668: Route staging DOGE to Fordefi mainnet'
+          state: CLOSED
+          url: https://github.com/paxosglobal/paxos-infra/pull/33423
+          headRepositoryOwner: paxosglobal
+        - headRefName: tom/chains-8605-fix-chain-gateway-rollout-sync-drift
+          number: 33190
+          title: 'CHAINS-8605: chain-gateway: drop explicit clusterScope:false to fix Argo CD sync drift'
+          state: CLOSED
+          url: https://github.com/paxosglobal/paxos-infra/pull/33190
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/chain-gateway-allow-estimatefee
+          number: 33168
+          title: 'CHAINS-0: Allow paxos-api → chain-gateway EstimateFee'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/33168
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/CHAINS-8569-enable-fordefi-kms-signer-staging
+          number: 33144
+          title: 'CHAINS-8569: Enable Fordefi KMS request signer in staging chain-gateway'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/33144
+          headRepositoryOwner: paxosglobal
+        - headRefName: CHAINS-8569/chain-gateway-fordefi-kms-announce-only
+          number: 33143
+          title: 'CHAINS-8569: chain-gateway Fordefi KMS signer announce-only bootstrap'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/33143
+          headRepositoryOwner: paxosglobal
+        - headRefName: codex/enable-sui-hot-button-pax-admin
+          number: 33452
+          title: Enable SUI hot wallet button in pax-admin staging
+          state: CLOSED
+          url: https://github.com/paxosglobal/paxos-infra/pull/33452
+          headRepositoryOwner: paxosglobal
+        - headRefName: CHAINS-8673-avax-quicknode-blockdaemon
+          number: 33365
+          title: 'CHAINS-8673: add staging AVAX QuickNode primary + Blockdaemon NPG fallback'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/33365
+          headRepositoryOwner: paxosglobal
+        - headRefName: hoplites/Tom-Wu/miaTzBm8
+          number: 33191
+          title: 'HOPLITES-0: Set smoke test pod service label to workload name for correct DD_SERVICE'
+          state: MERGED
+          url: https://github.com/paxosglobal/paxos-infra/pull/33191
+          headRepositoryOwner: paxosglobal
+        - headRefName: tomwu/stax-2508-skip-market-data-smoke-staging
+          number: 33135
+          title: 'STAX-2508: skip TestMarketData_HTTP in paxos-api smoke tests'
+          state: CLOSED
+          url: https://github.com/paxosglobal/paxos-infra/pull/33135
+          headRepositoryOwner: paxosglobal
+    /Users/tomwu/go/src/github.com/paxosglobal/txattest: []
+    /Users/tomwu/paxos-claude-skills: []

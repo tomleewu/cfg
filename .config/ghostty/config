@@ -13,3 +13,11 @@ macos-icon=custom-style
 macos-icon-frame=plastic
 macos-icon-ghost-color=000000
 macos-icon-screen-color=EBE5CC
+keybind = shift+enter=text:\x1b\r
+keybind = super+shift+digit_1=increase_font_size:1
+keybind = super+0=reset_font_size
+keybind = super+shift+m=text:/model claude-opus-4-8[1M]
+
+# Allow link clicking inside tmux
+mouse-shift-capture = never
+link-url = true
